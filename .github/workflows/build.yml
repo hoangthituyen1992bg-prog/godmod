@@ -21,7 +21,6 @@ jobs:
         with:
           name: godmod
           path: project/build/libs/*.jar
-      - run: gh release create build-${{ github.run_number }} project/build/libs/godmod-3.0.0.jar --title "God Mod ${{ github.run_number }}" --notes "Ban build moi"
+      - run: gh release create build-${{ github.run_number }} project/build/libs/godmod-*.jar --title "God Mod ${{ github.run_number }}" --notes "New build"
         env:
           GH_TOKEN: ${{ github.token }}
-
