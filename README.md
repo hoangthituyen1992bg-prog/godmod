@@ -1,10 +1,13 @@
-A powerful, deeply invasive mod for Minecraft Java 1.20.1 (Fabric), built with Mixin and ASM.
+Beta version - not fully tested yet.
 
-Commands:
-- /god : toggle god mode (invincibility, one-hit kills, nearby hostile mobs wiped on attack, 3x3x3 mining, flight, no hunger)
-- /zap : strike lightning where you're looking
-- /freeze : freeze / unfreeze nearby mobs
-- /x me|look ... : view and edit live game data
+Minecraft Java 1.20.1 (Fabric) mod using Mixin and ASM.
 
-Installation: put the .jar file and Fabric API into your mods folder.
-Warning: back up your world first, or try it in a new one.
+- /god : god mode (invincible, one-hit kills, 3x3x3 mining, flight)
+- /timestop : freeze time for everything except players
+- /gravity 0.02 : change gravity (normal is 0.08)
+- /nuke : huge explosion where you look
+- /zap : lightning where you look
+- /freeze : freeze nearby mobs
+- /x : view and edit game data
+
+Requires Fabric API. Back up your world first.
