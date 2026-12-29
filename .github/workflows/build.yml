@@ -42,6 +42,10 @@ jobs:
           - /x hook <class> <method> <value> : cancel a method or force its return value
           - /x unhook : restore everything
 
+          CALL AND EDIT CODE
+          - /x call <me|look|class> <method> <args> : call a method directly
+          - /x var <me|look|class> <name> <value> : read or edit a variable
+
           SETUP
           - Install Fabric and Fabric API, put the .jar in the mods folder
           - For hooks, add this JVM argument: -javaagent:<full path to the mod .jar>
