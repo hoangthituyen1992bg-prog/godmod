@@ -1,10 +1,12 @@
 Beta version - not fully tested yet.
 
-Minecraft Java 1.20.1 (Fabric) in-game data editor.
+One command in-game editor for Minecraft Java 1.20.1 (Fabric).
 
-- /x me|look nbt : view data
-- /x me|look set <key> <value> : edit data
-- /x me|look speed <value> : change speed
-- /x me|look fields, field : view and edit hidden fields
+Type /x to open an editing screen:
+- Look at a mob to edit it
+- Look at a chest, furnace or spawner to edit it
+- Look at nothing to edit yourself
+
+Save applies changes. Save + Lock keeps the values from changing (entities only).
 
 Requires Fabric API. Back up your world first.
