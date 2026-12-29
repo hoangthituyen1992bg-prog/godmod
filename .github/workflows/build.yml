@@ -21,6 +21,23 @@ jobs:
         with:
           name: godmod
           path: project/build/libs/*.jar
-      - run: gh release create build-${{ github.run_number }} project/build/libs/godmod-*.jar --title "God Mod ${{ github.run_number }}" --notes "New build"
+      - name: Release
         env:
           GH_TOKEN: ${{ github.token }}
+        run: |
+          JAR=$(ls project/build/libs/godmod-*.jar)
+          VER=$(basename "$JAR" .jar | sed 's/godmod-//')
+          cat > notes.md <<'EOF'
+          Beta version - not fully tested yet.
+
+          One command in-game editor for Minecraft Java 1.20.1 (Fabric).
+
+          Type /x to open the editing screen:
+          - Look at a mob, block, chest or spawner to edit it
+          - Look at the sky to edit yourself
+          - "Thế giới" button: time, weather, difficulty, game rules
+          - Save + Lock keeps entity values from changing
+
+          Requires Fabric API. Back up your world first.
+          EOF
+          gh release create "build-${{ github.run_number }}" "$JAR" --title "God Mod $VER - Fabric 1.20.1" --notes-file notes.md --latest
