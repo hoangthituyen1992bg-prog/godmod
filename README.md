@@ -7,11 +7,17 @@ EDIT DATA
 - "Thế giới" button: time, weather, difficulty, game rules
 - Save + Lock keeps entity values from changing
 
-ADVANCED
+HOOKS (Java agent)
 - /x find : show the class and methods of what you look at
+- /x dryrun <class> <method> <value> : check a hook before applying it
 - /x hook <class> <method> <value> : cancel a method or force its return value
+- /x hooks : list active hooks
+- /x unhook <id> : remove one hook
+
+CODE ACCESS
 - /x call <me|look|class> <method> <args> : call a method directly
 - /x var <me|look|class> <name> <value> : read or edit a variable
+- /x snaps, /x restore [id] : undo /x var changes
 
 SAFETY
 - /x reset : remove all hooks and locks
