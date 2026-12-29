@@ -46,6 +46,12 @@ jobs:
           - /x call <me|look|class> <method> <args> : call a method directly
           - /x var <me|look|class> <name> <value> : read or edit a variable
 
+          SAFETY
+          - /x reset : remove all hooks and locks
+          - The world is backed up to godmod-backups before the first change
+          - Every change is written to logs/latest.log first
+          - /x backup : make a new backup now
+
           SETUP
           - Install Fabric and Fabric API, put the .jar in the mods folder
           - For hooks, add this JVM argument: -javaagent:<full path to the mod .jar>
