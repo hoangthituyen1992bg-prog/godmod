@@ -1,14 +1,19 @@
 Edit your world and write small JavaScript mods without leaving Minecraft.
 
-Beta: the new scripting feature has not been tested yet.
+Beta: scripting and the new mixin events have not been tested yet.
 
+NEW IN 16.0.0
+- damage: change or cancel any damage
+- explode: stop explosions from breaking blocks
+- hunger: stop hunger drain
+
+FEATURES
 - /x : edit mobs, blocks, chests, yourself and the world
 - /x script : write JavaScript and run it, no rebuild needed
-  Events: break, use, attack, second
+  Events: break, use, attack, second, damage, explode, hunger
   Functions: on(), say(), cmd()
-- /x hook, call, var : advanced tools (hooks need the Java agent)
 - /x backup, reset, help : safety and help
+  (reset does not stop scripts: use the "Tắt" button)
 
-The world is backed up before the first change.
 Requires Fabric and Fabric API. Singleplayer or LAN host only.
-Read other people's scripts before running them.
+Back up your world first. Read other people's scripts before running them.
