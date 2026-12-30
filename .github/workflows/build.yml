@@ -55,6 +55,8 @@ jobs:
           - The world is backed up to godmod-backups before the first change
           - Every change is written to logs/latest.log first
           - /x backup : make a new backup now
+          - /x help : show the syntax of every command
+          - Only the 10 newest backups of each world are kept
 
           SETUP
           - Install Fabric and Fabric API, put the .jar in the mods folder
