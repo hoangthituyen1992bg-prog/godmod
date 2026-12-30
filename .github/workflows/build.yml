@@ -56,6 +56,18 @@ jobs:
           - Functions: on(event, fn), say(text), cmd(command)
           - Scripts run commands with full permission: read other people's scripts before using them
 
+          PLAYER ACCESS FROM SCRIPTS
+          - get(key), set(key, value) : read or change player data
+          - field(name, value), call(method, args) : player variables and methods (runtime names)
+
+          MORE SCRIPT FUNCTIONS
+          - heal(), fly(on), god(on), gravity(on), tp(x,y,z), push(x,y,z), pos()
+          - look(), lookGet(key), lookSet(key, value) : the mob or block you look at
+          - killNear(radius), magnet(radius)
+
+          ERRORS
+          - /x errors : show errors from latest.log and the last crash report, with a copy button
+
           SAFETY
           - /x reset : remove all hooks and locks
           - The world is backed up to godmod-backups before the first change
