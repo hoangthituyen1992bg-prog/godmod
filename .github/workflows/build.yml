@@ -50,6 +50,12 @@ jobs:
           - /x dryrun <class> <method> <value> : check a hook before applying it
           - /x snaps, /x restore [id] : undo /x var changes
 
+          WRITE MODS IN GAME (JavaScript)
+          - /x script : write code, press save to run it, no rebuild needed
+          - Events: break, use, attack, second
+          - Functions: on(event, fn), say(text), cmd(command)
+          - Scripts run commands with full permission: read other people's scripts before using them
+
           SAFETY
           - /x reset : remove all hooks and locks
           - The world is backed up to godmod-backups before the first change
