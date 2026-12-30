@@ -1,20 +1,18 @@
-Edit your world and write small JavaScript mods without leaving Minecraft.
+Write small Minecraft mods in JavaScript, right inside the game.
 
-Beta: scripting and the Mixin events have not been tested yet.
+Beta: the scripting features have not been tested yet.
 
-NEW IN 17.0.0
-- drop: change what blocks drop
-- mobdrop: change what mobs drop
-- spawn: stop mobs from spawning
-- xp: change the experience you gain
-- speed(n): mine n times faster
+NEW IN 18.0.0
+- chat, join, death, useentity, useitem events
+- jump(n): jump higher
 
 FEATURES
 - /x : edit mobs, blocks, chests, yourself and the world
-- /x script : write JavaScript and run it, no rebuild needed
+- /x script : write code and run it, no rebuild needed
   Events: break, use, attack, second, damage, explode, hunger,
-          drop, mobdrop, spawn, xp
-  Functions: on(), say(), cmd(), speed()
+          drop, mobdrop, spawn, xp, chat, join, death,
+          useentity, useitem
+  Functions: on(), say(), cmd(), speed(), jump()
 - /x backup, reset, help : safety and help
   (reset does not stop scripts: use the "Tắt" button)
 
