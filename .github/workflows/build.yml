@@ -52,7 +52,7 @@ jobs:
 
           WRITE MODS IN GAME (JavaScript)
           - /x script : write code, press save to run it, no rebuild needed
-          - Events: break, use, attack, second, damage, explode, hunger, drop, mobdrop, spawn, xp (mixins); speed(n) sets mining speed
+          - Events: break, use, attack, second, damage, explode, hunger, drop, mobdrop, spawn, xp (mixins); speed(n) sets mining speed; also chat, join, death, useentity, useitem; jump(n) sets jump power
           - Functions: on(event, fn), say(text), cmd(command)
           - Scripts run commands with full permission: read other people's scripts before using them
 
